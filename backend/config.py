@@ -18,7 +18,7 @@ CACHE_DIR = OUTPUT_DIR / "cache"
 EXPORT_DIR = OUTPUT_DIR / "exports"
 FRONTEND_DIR = PROJECT_ROOT / "frontend"
 
-APP_VERSION = "1.0.0"
+APP_VERSION = (PROJECT_ROOT / "VERSION").read_text(encoding="utf-8").strip()
 APP_NAME = "钛合金显微组织分析工作台"
 APP_NAME_EN = "Ti-Microstructure Studio"
 DEFAULT_PORT = 8770

@@ -1,5 +1,7 @@
 # Ti-Microstructure Studio · 钛合金显微组织分析工作台
 
+当前应用版本见 [VERSION](VERSION)，历次变化见 [更新日志](CHANGELOG.md)。从 [Releases](https://github.com/Biansjk/ti_microstructure_studio/releases) 下载带标签的源码。
+
 对 SEM/BSE 图像进行等轴 α、二次 α 和 β 相分割，估计面积分数、晶粒尺寸及片层宽度，支持人工修正、分组统计和导出。
 
 ## 本地运行
